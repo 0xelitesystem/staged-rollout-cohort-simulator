@@ -94,3 +94,7 @@ MIT. Copyright (c) 2026 RBL Industries LLC.
 - https://github.com/0xelitesystem/electron-release-matrix-auditor
 - https://github.com/0xelitesystem/yaml-type-coercion-auditor
 - https://github.com/0xelitesystem/retry-backoff-calculator
+
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
